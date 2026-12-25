@@ -1,6 +1,6 @@
 pipeline {
   environment{
-    sonar_server = "sonar.mytechblog.xyz"
+    sonar_server = "sonar.mytechops.xyz"
     RELEASE_VERSION = "1.0.${BUILD_NUMBER}"
   }
   agent {
